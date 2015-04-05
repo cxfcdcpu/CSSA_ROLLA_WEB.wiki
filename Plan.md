@@ -24,5 +24,10 @@ We should have some entities to fulfill out website.
 3. product entity contain all the information of all the products both for the food agent or second hand products.
 
 
+Here are plan for the security:
+* Protect information
+* Protect the user
+* Protect the site
+As our target people are students of MST and their families, we can did these in a light weight method.
 
 
