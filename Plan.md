@@ -16,5 +16,13 @@ These are the thought of the look at the website.
 Here is the plan of the data base:
 
 We should have some entities to fulfill out website.
-1. 
+
+1. person entity contain the information of the people signed in our website.
+
+2. message entity contain the all message from person.
+
+3. product entity contain all the information of all the products both for the food agent or second hand products.
+
+
+
 
