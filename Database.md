@@ -11,7 +11,7 @@ userName VARCHAR(20) NOT NULL
 userType ENUM{"admin","partnar","member"} NOT NULL  
 email VARCHAR(30) NOT NULL  
 address VARCHAR(100) 
-phone INT 
+phone INT   
 pass VARCHAR(20) NOT NULL  
 firstName VARCHAR(20) NOT NULL  
 lastName VARCHAR(40) NOT NULL  
