@@ -23,9 +23,9 @@ CREATE TABLE `USER`(
 `date_expire` DATE NOT NULL,  
 `date_create` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,  
 `date_modified` TIMESTAMP NOT NULL DEFAULT '0000-00-00 00:00:00',   
-PRIMARY KEY('userID'),  
-UNIQUE KEY 'username',  
-UNIQUE KEY 'email',  
+PRIMARY KEY(`userID`),  
+UNIQUE KEY `username`(`username`),  
+UNIQUE KEY `email`(`email`),  
 ) DEFAULT CHARSET=utf8;  
 
 order table: store every transaction the seller, the buyer and the item.  
