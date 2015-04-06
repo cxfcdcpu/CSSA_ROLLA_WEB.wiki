@@ -1,4 +1,4 @@
-Here is how I play my website.
+Here is how I play the website.
 
 The site should be a good platform for all the Chinese student or family of Rolla. Later it may server Indian or more foreign student community. So it should be clean and smooth, Free of ads. 
 
