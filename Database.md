@@ -10,7 +10,7 @@ userID INT UNSIGNED NOT NULL AUTO_INCREMENT
 userName VARCHAR(20) NOT NULL  
 userType ENUM{"admin","partnar","member"} NOT NULL  
 email VARCHAR(30) NOT NULL  
-address VARCHAR(100) 
+address VARCHAR(100)  
 phone INT   
 pass VARCHAR(20) NOT NULL  
 firstName VARCHAR(20) NOT NULL  
